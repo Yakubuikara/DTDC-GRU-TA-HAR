@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas==2.2.2
+opencv-python==4.10.0.84
+matplotlib==3.8.4
+seaborn==0.13.2
+scikit-learn==1.4.2
+tensorflow==2.15.0
+
+# Additional utilities used in experiments
+imageio>=2.34.0
+tqdm>=4.66.0
+ipykernel>=6.29.0
+notebook>=7.0.0
